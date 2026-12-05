@@ -29,8 +29,9 @@ pip install torch numpy sympy pytest
 # 1) unit tests
 pytest tests/ -q
 # 2) train a small omni checkpoint, then run the smoke suite
-python train_omni.py          # produces omni_cot.pt (see script for options)
-python smoke_all.py           # writes smoke_all_results.json
+python train_cot.py          # default output: omni_cot.pt
+python smoke_all.py          # writes smoke_all_results.json
+# (train_omni.py is the base omni trainer; default output: omni_trained.pt)
 ```
 
 ## Status
